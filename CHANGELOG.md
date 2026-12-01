@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [2.0.2] - Unreleased
+## [2.0.2] - 2026-12-01
 [2.0.2]: https://github.com/Smile-SA/magento2-module-store-delivery/compare/2.0.1...2.0.2
 
 - Supported platforms: Magento 2.4.4 and 2.4.5 only, PHP 8.1
